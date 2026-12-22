@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://yanjunlin828-dotcom.github.io/Starry-Christmas-Tree/"><strong>🎄 在线体验 · Live Demo</strong></a> ·
   <a href="#快速开始">快速开始</a> ·
   <a href="#挂上照片">挂上照片</a> ·
   <a href="#构建与部署">构建与部署</a> ·
@@ -14,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/demo.gif" width="600" alt="转动手绘粒子圣诞树，点开星星相册，看一张小狐狸明信片，再回到树下放一朵爱心烟花">
+  <a href="https://yanjunlin828-dotcom.github.io/Starry-Christmas-Tree/"><img src="assets/demo.gif" width="600" alt="转动手绘粒子圣诞树，点开星星相册，看一张小狐狸明信片，再回到树下放一朵爱心烟花"></a>
 </p>
 
 手指轻轻一拨，藏在树枝间的四只毛绒玩偶会依次转到眼前。点亮一张相纸，看完再挂回去。等它绕到树背后，下一张回忆就会悄悄挂上来。
@@ -59,6 +60,12 @@ npm run dev
 
 ## 构建与部署
 
+每次推送到 `main` 后，[GitHub Actions](.github/workflows/pages.yml) 会自动测试和构建项目。检查通过后，GitHub Pages 会发布 `dist/` 中的文件。可以在 [Actions 页面](https://github.com/yanjunlin828-dotcom/Starry-Christmas-Tree/actions/workflows/pages.yml) 查看进度。
+
+在自己的仓库部署时，打开 **Settings → Pages**，将 **Source** 设为 **GitHub Actions**，再到 **Actions → Deploy Christmas Tree to Pages** 选择 **Run workflow**，从 `main` 运行一次。
+
+在本地验证构建可以运行以下命令。
+
 ```sh
 npm test
 npm run build
@@ -80,6 +87,8 @@ npm run build
 Three.js 的许可见 [THREE-LICENSE.txt](THREE-LICENSE.txt)。该文件仅适用于 Three.js。
 
 ## English
+
+[Open the live Christmas tree](https://yanjunlin828-dotcom.github.io/Starry-Christmas-Tree/)
 
 Starry Christmas Tree is a hand-drawn 3D particle Christmas tree built with Three.js, Canvas and the Web Audio API. Drag to spin the tree, tap the star to open the album, or hold a branch and release to set off heart-shaped fireworks. Each tap plays the next note of *Jingle Bells*.
 
