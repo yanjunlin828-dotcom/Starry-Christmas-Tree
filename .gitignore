@@ -1,0 +1,33 @@
+# Generated files and local settings
+node_modules/
+dist/
+.DS_Store
+*.log
+*.zip
+.env*
+.npmrc
+.openai/
+.vscode/
+.idea/
+
+# Photos belong in the browser. Only allow bundled artwork.
+memories/
+private/
+photos/
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.[wW][eE][bB][pP]
+*.[pP][nN][gG]
+*.[gG][iI][fF]
+*.[aA][vV][iI][fF]
+*.[mM][oO][vV]
+*.[mM][pP]4
+!/assets/merry-christmas.png
+!/assets/preview.webp
+!/assets/demo.gif
+!/assets/charms/cape.webp
+!/assets/charms/miffy.webp
+!/assets/charms/neko.webp
+!/assets/charms/tuantuan.webp
